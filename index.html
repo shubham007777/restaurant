@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpiceVilla Restaurant</title>
+    <style>
+        body { margin:0; font-family:Arial,sans-serif; background:#f4f6f7; }
+        header { background-image:url("https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg");
+            background-size:cover; background-position:center; padding:45px 10px; text-align:center; color:white; text-shadow:1px 1px 3px #000; }
+        header h1 { margin:0; font-size:36px; }
+        .nav { background:#222; padding:8px 0; text-align:center; }
+        .nav a { color:white; text-decoration:none; margin:0 15px; font-size:14px; }
+        .container { background:white; width:90%; max-width:1000px; margin:18px auto;
+            padding:14px; border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,0.06); }
+        h2 { margin:0 0 10px; color:#222; font-size:22px; }
+        .menu-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+        .item { background:#fafafa; border:1px solid #ddd; padding:8px; border-radius:4px; }
+        .item img { width:100%; height:90px; object-fit:cover; border-radius:4px; }
+        .price { color:#d32f2f; font-weight:bold; margin-top:4px; }
+        .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+        .gallery img { width:100%; height:95px; object-fit:cover; border-radius:4px; }
+        .reviews div { background:#f9fafb; padding:10px; border:1px solid #eee; border-radius:4px; margin-top:8px; }
+        .booking label { display:block; font-size:13px; margin:5px 0 2px; }
+        .booking input { width:100%; padding:6px; border:1px solid #ccc; border-radius:3px; }
+        .booking button { margin-top:8px; padding:7px 15px; background:#ff5722; border:none; border-radius:4px;
+            color:white; cursor:pointer; font-size:13px; }
+        footer { background:#222; padding:10px 0; text-align:center; font-size:12px; color:white; margin-top:18px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SpiceVilla</h1>
+    <p>Authentic Indian Flavours • Since 1998</p>
+</header>
+
+<div class="nav">
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reserve">Reserve</a>
+    <a href="#reviews">Reviews</a>
+</div>
+
+<div class="container" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+        <div class="item">
+            <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg">
+            <h3>Butter Chicken</h3>
+            <p class="price">₹350</p>
+        </div>
+        <div class="item">
+            <img src="https://images.pexels.com/photos/590822/pexels-photo-590822.jpeg">
+            <h3>Paneer Tikka</h3>
+            <p class="price">₹220</p>
+        </div>
+        <div class="item">
+            <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg">
+            <h3>Veg Biryani</h3>
+            <p class="price">₹180</p>
+        </div>
+        <div class="item">
+            <img src="https://images.pexels.com/photos/277253/pexels-photo-277253.jpeg">
+            <h3>Chicken Biryani</h3>
+            <p class="price">₹260</p>
+        </div>
+        <div class="item">
+            <img src="https://images.pexels.com/photos/2474658/pexels-photo-2474658.jpeg">
+            <h3>Masala Dosa</h3>
+            <p class="price">₹120</p>
+        </div>
+        <div class="item">
+            <img src="https://images.pexels.com/photos/704569/pexels-photo-704569.jpeg">
+            <h3>Cold Coffee</h3>
+            <p class="price">₹90</p>
+        </div>
+    </div>
+    <hr>
+</div>
+
+<div class="container" id="gallery">
+    <h2>Food Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg">
+        <img src="https://images.pexels.com/photos/1580466/pexels-photo-1580466.jpeg">
+        <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg">
+        <img src="https://images.pexels.com/photos/128388/pexels-photo-128388.jpeg">
+        <img src="https://images.pexels.com/photos/616404/pexels-photo-616404.jpeg">
+        <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg">
+    </div>
+    <hr>
+</div>
+
+<div class="container" id="reserve">
+    <h2>Reserve a Table</h2>
+    <div class="booking">
+        <label>Your Name</label>
+        <input type="text" placeholder="Full Name">
+        <label>Phone Number</label>
+        <input type="text" placeholder="+91-XXXXXXXXXX">
+        <label>Date</label>
+        <input type="text" placeholder="dd-mm-yyyy">
+        <label>People</label>
+        <input type="number" placeholder="2">
+        <button>Book Now</button>
+    </div>
+    <hr>
+</div>
+
+<div class="container" id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="reviews">
+        <div>
+            <p>“Amazing biryani and quick service. One of the best restaurants in Pune!”</p>
+            <strong>- Rohan Patil</strong>
+        </div>
+        <div>
+            <p>“Loved the ambience and taste. Butter chicken was heavenly!”</p>
+            <strong>- Simran Kaur</strong>
+        </div>
+        <div>
+            <p>“Affordable, tasty and hygienic. Cold coffee is a must try.”</p>
+            <strong>- Aisha Khan</strong>
+        </div>
+    </div>
+</div>
+
+<footer>
+    SpiceVilla Restaurant | Pune, India | +91-98765 22211 | spicevilla@food.in
+</footer>
+
+</body>
+</html>
